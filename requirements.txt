@@ -1,0 +1,18 @@
+# Equalizador de 5 Bandas - Dependências
+# =======================================
+
+# Interface gráfica moderna
+customtkinter>=5.2.0
+
+# Processamento de áudio
+numpy>=1.24.0
+pyaudio>=0.2.13
+
+# Carregamento de arquivos de áudio (MP3, WAV, etc.)
+pydub>=0.25.1
+
+# Nota: Para MP3, o pydub requer ffmpeg instalado no sistema
+# Windows: choco install ffmpeg  ou  winget install ffmpeg
+# Linux: sudo apt install ffmpeg
+# macOS: brew install ffmpeg
+
